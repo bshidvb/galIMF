@@ -1,0 +1,6 @@
+# final alive stellar mass in log
+10.175420053047699
+# final alive + remnant mass in log
+11.136528298164771
+# (alive + remnant) / alive IN LOG
+0.9611082451170727

@@ -1,0 +1,6 @@
+# final SN_energy_release
+1.6154990669227158e+60
+# final binding_energy
+2.600159563165267e+58
+# final gas_kinetic_energy
+2.90339214011581e+90

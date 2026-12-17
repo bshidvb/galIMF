@@ -1,0 +1,4 @@
+# final SNIa_number per stellar mass formed
+0.0015333555962851882
+# final SNII_number per stellar mass formed
+0.01296048632981885
