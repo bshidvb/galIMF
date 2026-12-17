@@ -2,7 +2,7 @@ import galevo_nitrogen as galevo
 
     # For gas_mass_dependent SFH model, we need to provide the gas mass evolution.
     # This is an example of how to generate a gas mass evolution.
-Log_SFR = 0.3   # 20 M_sun/yr (Tacchella et al. 2023)
+Log_SFR = 3   # 20 M_sun/yr (Tacchella et al. 2023)
 SFEN = 100       # 70 ± 40 Myr (Tacchella et al. 2023)
 SFE = 0.008
 tau_infall_list = [0.0065]
